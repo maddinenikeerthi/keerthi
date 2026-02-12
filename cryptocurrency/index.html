@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crypto To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🚀 Crypto To-Do List</h1>
+
+    <div class="stats">
+        <div>🪙 Coins: <span id="coins">0</span></div>
+        <div>🏆 Level: <span id="level">1</span></div>
+        <div>🔥 Streak: <span id="streak">0</span> Days</div>
+    </div>
+
+    <div class="form-section">
+
+        <div class="input-group">
+            <label>Task Title</label>
+            <input type="text" id="taskInput" placeholder="Enter task title">
+        </div>
+
+        <div class="input-group">
+            <label>Due Date</label>
+            <input type="date" id="dueDate">
+        </div>
+
+        <div class="input-group">
+            <label>Priority of Work</label>
+            <select id="priority">
+                <option value="">Select Priority</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Category</label>
+            <select id="category">
+                <option value="">Select Category</option>
+                <option>Work</option>
+                <option>Personal</option>
+                <option>Study</option>
+                <option>Fitness</option>
+                <option>Finance</option>
+            </select>
+        </div>
+
+        <button onclick="addTask()">⛏ Add Task</button>
+        <button onclick="deleteTask()"> Delete task</button>
+        <button onclick="toggleHistory()">📜 Transaction History</button>
+
+    </div>
+
+    <div class="filters">
+        <button onclick="filterTasks('all')">All</button>
+        <button onclick="filterTasks('pending')">Pending</button>
+        <button onclick="filterTasks('completed')">Completed</button>
+    </div>
+
+    <div class="section-box">
+        <h3>📋 Tasks</h3>
+        <ul id="taskList"></ul>
+    </div>
+
+    <div class="section-box" id="historyBox" style="display:none;">
+        <h3>📜 Transaction History</h3>
+        <ul id="historyList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
